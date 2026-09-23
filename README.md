@@ -26,10 +26,10 @@ Transazioni reali di un e-commerce UK-based, non-store, specializzato in articol
 Sono state realizzate due varianti della dashboard, che differiscono nella visualizzazione del fatturato per paese.
 
 **Opzione 1 — Grafico a barre per paese:**
-!\[Dashboard - versione a barre](dashboard_opzione_barre.jpg)
+![Dashboard - versione a barre](dashboard_opzione_barre.jpg)
 
 **Opzione 2 — Mappa a bolle per paese:**
-!\[Dashboard - versione a mappa](dashboard_opzione_mappa.jpg)
+![Dashboard - versione a mappa](dashboard_opzione_mappa.jpg)
 
 ## Insight principali
 
