@@ -26,10 +26,10 @@ Transazioni reali di un e-commerce UK-based, non-store, specializzato in articol
 Sono state realizzate due varianti della dashboard, che differiscono nella visualizzazione del fatturato per paese.
 
 **Opzione 1 — Grafico a barre per paese:**
-!\[Dashboard - versione a barre](dashboard\_opzione\_barre.jpg)
+!\[Dashboard - versione a barre](dashboard_opzione_barre.jpg)
 
 **Opzione 2 — Mappa a bolle per paese:**
-!\[Dashboard - versione a mappa](dashboard\_opzione\_mappa.jpg)
+!\[Dashboard - versione a mappa](dashboard_opzione_mappa.jpg)
 
 ## Insight principali
 
@@ -40,7 +40,7 @@ Sono state realizzate due varianti della dashboard, che differiscono nella visua
 
 ## File in questo repository
 
-* `analisi\_vendite.sql` — script SQL completo (pulizia dati + query di analisi)
-* `dashboard\_opzione\_barre.jpg` — dashboard con grafico a barre per paese
-* `dashboard\_opzione\_mappa.jpg` — dashboard con mappa a bolle per paese
+* `analisi_vendite.sql` — script SQL completo (pulizia dati + query di analisi)
+* `dashboard_opzione_barre.jpg` — dashboard con grafico a barre per paese
+* `dashboard_opzione_mappa.jpg` — dashboard con mappa a bolle per paese
 
