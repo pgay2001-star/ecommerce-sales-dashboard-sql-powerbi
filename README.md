@@ -36,7 +36,7 @@ Sono state realizzate due varianti della dashboard, che differiscono nella visua
 * Fatturato totale: **8,91 milioni di sterline** su **4.338 clienti** e **\~18.500 ordini**
 * Forte crescita del fatturato tra agosto e novembre 2011 (+90% circa), probabilmente legata ad acquisti stagionali/wholesale in vista delle festività
 * Il Regno Unito genera la quasi totalità del fatturato, con una lunga coda di paesi europei minori
-* Il **18% dei clienti** (segmentazione RFM) risulta "a rischio abbandono" — non acquista da più di 180 giorni
+* Il **20% dei clienti** (segmentazione RFM) risulta "a rischio abbandono" — non acquista da più di 180 giorni
 
 ## File in questo repository
 
