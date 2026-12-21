@@ -16,7 +16,7 @@ Transazioni reali di un e-commerce UK-based, non-store, specializzato in articol
 
 ## Processo
 
-1. **Data cleaning (SQL)**: rimozione di cancellazioni, quantità/prezzi non validi, clienti anonimi e codici non-prodotto (spedizioni, correzioni manuali), conversione tipi di dato da testo a numerico/data.
+1. **Data cleaning (SQL)**: rimozione di cancellazioni, quantità/prezzi non validi, clienti anonimi e codici non-prodotto (spedizioni, correzioni manuali), conversione tipo di dato da testo a numerico/data.
 2. **Analisi (SQL)**: query aggregate per fatturato mensile, top 10 prodotti, fatturato per paese, KPI riassuntivi.
 3. **Segmentazione clienti**: modello **RFM** (Recency, Frequency, Monetary) implementato in SQL con `CASE WHEN`, per classificare i clienti in 4 segmenti (Top, Attivo, Occasionale, A Rischio).
 4. **Dashboard (Power BI)**: collegamento diretto a BigQuery, visualizzazione di KPI, trend temporale, top prodotti, distribuzione geografica e segmentazione clienti.
